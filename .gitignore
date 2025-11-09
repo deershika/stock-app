@@ -1,0 +1,16 @@
+# 仮想環境と秘密情報
+.venv/
+.env
+main.py
+uv.lock
+.python-version
+pyproject.toml
+
+# キャッシュ・ログ
+__pycache__/
+*.log
+data/cache/
+
+# 設定ファイル
+
+.streamlit/

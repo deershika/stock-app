@@ -1,0 +1,12 @@
+streamlit
+pyinstaller
+pandas
+requests
+plotly
+seaborn
+matplotlib
+pydantic
+pydantic_settings
+pytest
+pytest-mock
+selenium
